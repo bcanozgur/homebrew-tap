@@ -1,6 +1,6 @@
 cask "quotawarmer" do
-  version "1.5.0"
-  sha256 "6d7ee922a41a0bccba8907312e19b110eec00489e1d1827686a1d560bf84644f"
+  version "1.6.0"
+  sha256 "1407ff5684f64efa6508836ab75868154489e52994cc59a5e55bcb5f28c0bcf5"
 
   url "https://github.com/bcanozgur/quota-warmer/releases/download/v#{version}/QuotaWarmer-#{version}-universal.dmg"
   name "QuotaWarmer"
